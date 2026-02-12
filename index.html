@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کارت ویزیت دیجیتال nfcmart</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:tahoma;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#010101,#474545);
+overflow:hidden;
+}
+
+/* نور پس زمینه */
+body::before{
+content:'';
+position:absolute;
+width:400px;
+height:400px;
+background:#063a49;
+filter:blur(120px);
+opacity:0.3;
+top:10%;
+left:10%;
+}
+
+.card{
+width:330px;
+padding:25px;
+text-align:center;
+border-radius:30px;
+background:rgba(255,255,255,0.12);
+backdrop-filter:blur(25px);
+-webkit-backdrop-filter:blur(25px);
+border:1px solid rgba(255,255,255,0.25);
+box-shadow:0 10px 40px rgba(0,0,0,0.4);
+animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.profile-img{
+width:95px;
+height:95px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid rgba(255,255,255,0.5);
+margin-bottom:15px;
+}
+
+h2{
+color:white;
+margin-bottom:5px;
+}
+
+p{
+color:#dcdcdc;
+font-size:14px;
+margin-bottom:15px;
+}
+
+.btn{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+margin-top:10px;
+padding:12px;
+border-radius:18px;
+text-decoration:none;
+color:white;
+background:rgba(255,255,255,0.18);
+transition:0.35s;
+font-size:14px;
+}
+
+.btn:hover{
+transform:translateY(-3px) scale(1.03);
+background:rgba(255,255,255,0.35);
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="photo_2026-02-08_08-32-03.jpg" class="profile-img">
+
+<h2>Amir Gn</h2>
+<p>kish.vand |     
+    Member of the wrestling Federation</p>
+
+<a href="tel:+989128012009" class="btn"><i class="fa-solid fa-phone"></i> تماس</a>
+<a href="mailto:youremail@example.com" class="btn"><i class="fa-brands fa-Email"></i> ایمیل</a>
+<a href="https://instagram.com/_.amirgn"  class="btn"><i class="fa-brands fa-instagram"></i> اینستاگرام</a>
+
+</div>
+
+</body>
+</html>
